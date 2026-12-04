@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Nekos-Custom-NSFW-AdGuard-Filter](https://github.com/MarshMeadow/Nekos-Custom-NSFW-AdGuard-Filter)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Nekos-Custom-NSFW-AdGaurd-Filter
 For blocking NSFW Or Sexual Content with AdGaurd Filters..
 
